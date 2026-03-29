@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Curator - Add Task</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-background": "#191c1d",
+              "tertiary-container": "#006767",
+              "primary-fixed-dim": "#b1c5ff",
+              "secondary-fixed": "#dce3ee",
+              "surface-container-highest": "#e1e3e4",
+              "secondary": "#585f69",
+              "on-secondary-fixed-variant": "#404750",
+              "surface-dim": "#d9dadb",
+              "outline-variant": "#c3c6d5",
+              "tertiary-fixed": "#93f2f2",
+              "surface-container-low": "#f3f4f5",
+              "primary-container": "#1a56be",
+              "inverse-primary": "#b1c5ff",
+              "secondary-fixed-dim": "#c0c7d2",
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#f8f9fa",
+              "on-tertiary-container": "#85e4e4",
+              "secondary-container": "#d9e0eb",
+              "outline": "#737784",
+              "on-surface-variant": "#434653",
+              "on-primary": "#ffffff",
+              "background": "#f8f9fa",
+              "tertiary-fixed-dim": "#76d6d5",
+              "on-tertiary": "#ffffff",
+              "on-tertiary-fixed-variant": "#004f4f",
+              "primary": "#003f98",
+              "inverse-on-surface": "#f0f1f2",
+              "surface-variant": "#e1e3e4",
+              "on-error": "#ffffff",
+              "primary-fixed": "#d9e2ff",
+              "surface-tint": "#1f59c1",
+              "error": "#ba1a1a",
+              "on-primary-fixed-variant": "#00419d",
+              "inverse-surface": "#2e3132",
+              "tertiary": "#004d4d",
+              "on-error-container": "#93000a",
+              "on-tertiary-fixed": "#002020",
+              "on-secondary": "#ffffff",
+              "on-primary-container": "#c5d4ff",
+              "surface": "#f8f9fa",
+              "error-container": "#ffdad6",
+              "on-primary-fixed": "#001946",
+              "on-secondary-container": "#5c636d",
+              "surface-container-high": "#e7e8e9",
+              "on-secondary-fixed": "#151c24",
+              "on-surface": "#191c1d",
+              "surface-container": "#edeeef"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .backdrop-blur-custom {
+            backdrop-filter: blur(12px);
+            background-color: rgba(248, 249, 250, 0.85);
+        }
+        .keyboard-mock {
+            background: #d1d5db;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-surface antialiased overflow-hidden h-screen flex flex-col">
+<!-- Background Content (Dimmed) -->
+<div class="flex-1 px-6 pt-24 opacity-30 grayscale-[0.5] pointer-events-none">
+<header class="mb-12">
+<h1 class="font-headline text-display-lg text-primary font-extrabold tracking-tight leading-none">24</h1>
+<p class="font-headline text-headline-md text-on-surface-variant font-bold">Today's Focus</p>
+</header>
+<div class="space-y-6">
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm">
+<div class="flex items-center gap-4">
+<div class="w-6 h-6 rounded-full border-2 border-outline-variant"></div>
+<div class="h-4 w-48 bg-surface-container-high rounded-full"></div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm">
+<div class="flex items-center gap-4">
+<div class="w-6 h-6 rounded-full border-2 border-outline-variant"></div>
+<div class="h-4 w-32 bg-surface-container-high rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Overlay Wrapper -->
+<div class="fixed inset-0 bg-on-background/20 backdrop-blur-sm z-40 flex flex-col justify-end">
+<!-- Input Area Container -->
+<div class="bg-surface-container-lowest rounded-t-[2rem] p-6 pb-4 shadow-2xl z-50 animate-in slide-in-from-bottom duration-300">
+<div class="w-12 h-1 bg-outline-variant/30 rounded-full mx-auto mb-6"></div>
+<div class="space-y-4">
+<div class="relative">
+<input autofocus="" class="w-full bg-transparent border-none focus:ring-0 text-headline-md font-headline font-semibold text-on-surface placeholder-on-surface-variant/50 p-0" placeholder="Input new task here" type="text"/>
+<div class="h-[2px] w-full bg-primary mt-2"></div>
+</div>
+<!-- Action Bar -->
+<div class="flex items-center justify-between pt-2">
+<div class="flex gap-2">
+<!-- Category Button -->
+<button class="flex items-center justify-center w-12 h-12 rounded-xl bg-secondary-container text-on-secondary-container hover:bg-primary-fixed transition-colors">
+<span class="material-symbols-outlined" data-icon="sell">sell</span>
+</button>
+<!-- Calendar Button -->
+<button class="flex items-center justify-center w-12 h-12 rounded-xl bg-secondary-container text-on-secondary-container hover:bg-primary-fixed transition-colors">
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+</button>
+<!-- Branch Button -->
+<button class="flex items-center justify-center w-12 h-12 rounded-xl bg-secondary-container text-on-secondary-container hover:bg-primary-fixed transition-colors">
+<span class="material-symbols-outlined" data-icon="account_tree">account_tree</span>
+</button>
+</div>
+<!-- Confirm Action -->
+<button class="flex items-center justify-center px-6 h-12 rounded-full bg-primary text-on-primary font-bold shadow-lg shadow-primary/20 hover:scale-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined mr-2" data-icon="check" style="font-variation-settings: 'FILL' 1;">check</span>
+                        Create
+                    </button>
+</div>
+</div>
+</div>
+<!-- Simulated Mobile Keyboard -->
+<div class="keyboard-mock w-full bg-slate-200/90 backdrop-blur-md border-t border-slate-300 p-2 select-none h-[280px]">
+<div class="grid grid-cols-10 gap-1.5 mb-2">
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">Q</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">W</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">E</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">R</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">T</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">Y</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">U</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">I</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">O</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">P</div>
+</div>
+<div class="grid grid-cols-9 gap-1.5 px-4 mb-2">
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">A</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">S</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">D</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">F</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">G</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">H</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">J</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">K</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">L</div>
+</div>
+<div class="grid grid-cols-9 gap-1.5 mb-2">
+<div class="bg-slate-300 rounded-lg h-10 flex items-center justify-center shadow-sm col-span-1.5">
+<span class="material-symbols-outlined text-slate-700">shift</span>
+</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">Z</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">X</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">C</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">V</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">B</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">N</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">M</div>
+<div class="bg-slate-300 rounded-lg h-10 flex items-center justify-center shadow-sm col-span-1.5">
+<span class="material-symbols-outlined text-slate-700">backspace</span>
+</div>
+</div>
+<div class="grid grid-cols-10 gap-1.5">
+<div class="bg-slate-300 rounded-lg h-10 flex items-center justify-center shadow-sm col-span-2 font-bold text-slate-700">123</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm col-span-5 text-slate-400">space</div>
+<div class="bg-white rounded-lg h-10 flex items-center justify-center shadow-sm font-medium text-slate-800">.</div>
+<div class="bg-primary rounded-lg h-10 flex items-center justify-center shadow-sm col-span-2 text-white font-bold">Done</div>
+</div>
+<!-- Home Indicator -->
+<div class="w-32 h-1 bg-slate-500 rounded-full mx-auto mt-6"></div>
+</div>
+</div>
+<!-- Hidden Screen Elements to satisfy constraints -->
+<div class="hidden">
+<!-- TopAppBar Placeholder Mapping -->
+<header class="bg-slate-50/85 dark:bg-slate-900/85 backdrop-blur-md text-blue-900 dark:text-blue-400 font-manrope tracking-tight font-bold fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 w-full">
+<span class="material-symbols-outlined">menu</span>
+<span class="text-xl font-black text-blue-900 dark:text-blue-100">The Curator</span>
+<span class="material-symbols-outlined">more_vert</span>
+</header>
+<!-- BottomNavBar Placeholder Mapping -->
+<nav class="fixed bottom-0 w-full z-50 pb-safe bg-slate-50/85 dark:bg-slate-900/85 backdrop-blur-md shadow-sm dark:shadow-none flex justify-around items-center h-20 w-full px-4">
+<div class="flex flex-col items-center justify-center bg-blue-100 dark:bg-blue-900/40 text-blue-900 dark:text-blue-100 rounded-2xl px-5 py-1.5">
+<span class="material-symbols-outlined">check_circle</span>
+<span class="text-[10px] font-bold font-inter uppercase tracking-widest">Tasks</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-1.5">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="text-[10px] font-bold font-inter uppercase tracking-widest">Calendar</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-1.5">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold font-inter uppercase tracking-widest">Mine</span>
+</div>
+</nav>
+</div>
+</body></html>

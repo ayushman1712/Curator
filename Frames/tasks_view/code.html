@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Curator - Tasks</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-background": "#191c1d",
+              "tertiary-container": "#006767",
+              "primary-fixed-dim": "#b1c5ff",
+              "secondary-fixed": "#dce3ee",
+              "surface-container-highest": "#e1e3e4",
+              "secondary": "#585f69",
+              "on-secondary-fixed-variant": "#404750",
+              "surface-dim": "#d9dadb",
+              "outline-variant": "#c3c6d5",
+              "tertiary-fixed": "#93f2f2",
+              "surface-container-low": "#f3f4f5",
+              "primary-container": "#1a56be",
+              "inverse-primary": "#b1c5ff",
+              "secondary-fixed-dim": "#c0c7d2",
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#f8f9fa",
+              "on-tertiary-container": "#85e4e4",
+              "secondary-container": "#d9e0eb",
+              "outline": "#737784",
+              "on-surface-variant": "#434653",
+              "on-primary": "#ffffff",
+              "background": "#f8f9fa",
+              "tertiary-fixed-dim": "#76d6d5",
+              "on-tertiary": "#ffffff",
+              "on-tertiary-fixed-variant": "#004f4f",
+              "primary": "#003f98",
+              "inverse-on-surface": "#f0f1f2",
+              "surface-variant": "#e1e3e4",
+              "on-error": "#ffffff",
+              "primary-fixed": "#d9e2ff",
+              "surface-tint": "#1f59c1",
+              "error": "#ba1a1a",
+              "on-primary-fixed-variant": "#00419d",
+              "inverse-surface": "#2e3132",
+              "tertiary": "#004d4d",
+              "on-error-container": "#93000a",
+              "on-tertiary-fixed": "#002020",
+              "on-secondary": "#ffffff",
+              "on-primary-container": "#c5d4ff",
+              "surface": "#f8f9fa",
+              "error-container": "#ffdad6",
+              "on-primary-fixed": "#001946",
+              "on-secondary-container": "#5c636d",
+              "surface-container-high": "#e7e8e9",
+              "on-secondary-fixed": "#151c24",
+              "on-surface": "#191c1d",
+              "surface-variant": "#e1e3e4",
+              "surface-container": "#edeeef"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed">
+<!-- TopAppBar Shell -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/85 backdrop-blur-md flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<button class="text-blue-900 hover:bg-slate-200/50 p-2 rounded-full transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="text-xl font-black text-blue-900 font-manrope tracking-tight">The Curator</h1>
+</div>
+<div class="flex items-center gap-1">
+<button class="text-blue-900 hover:bg-slate-200/50 p-2 rounded-full transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</header>
+<main class="pt-20 pb-28 px-6 max-w-2xl mx-auto">
+<!-- Header Section: Editorial Display -->
+<section class="mb-8">
+<p class="text-label-md font-bold text-primary uppercase tracking-[0.2em] mb-2">Today's Focus</p>
+<div class="flex items-baseline gap-4">
+<h2 class="text-6xl font-headline font-extrabold tracking-tighter text-on-surface">12</h2>
+<div class="flex flex-col">
+<span class="text-xl font-bold font-headline text-on-surface-variant leading-none">March</span>
+<span class="text-sm font-medium text-outline">8 active tasks</span>
+</div>
+</div>
+</section>
+<!-- Category Chip Group & Menu -->
+<div class="flex items-center justify-between gap-4 mb-10">
+<div class="flex-1 overflow-x-auto no-scrollbar flex items-center gap-2">
+<!-- Chips -->
+<button class="px-5 py-2 rounded-full bg-primary text-on-primary text-sm font-semibold transition-all shadow-sm">All</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-high text-on-surface-variant text-sm font-medium hover:bg-surface-container-highest transition-all">Work</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-high text-on-surface-variant text-sm font-medium hover:bg-surface-container-highest transition-all">Personal</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-high text-on-surface-variant text-sm font-medium hover:bg-surface-container-highest transition-all">Wishlist</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest transition-all shrink-0">
+<span class="material-symbols-outlined text-xl" data-icon="add">add</span>
+</button>
+</div>
+<!-- Category Context Menu (Visual representation of the requirement) -->
+<div class="relative group">
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-high transition-all">
+<span class="material-symbols-outlined" data-icon="more_horiz">more_horiz</span>
+</button>
+<!-- Pseudo-dropdown on hover for visualization -->
+<div class="absolute right-0 top-12 w-48 bg-surface-container-lowest rounded-xl shadow-xl border border-outline-variant/15 py-2 hidden group-hover:block z-20">
+<a class="flex items-center px-4 py-2.5 text-sm hover:bg-surface-container-low text-on-surface" href="#"><span class="material-symbols-outlined mr-3 text-lg" data-icon="settings">settings</span>Manage categories</a>
+<a class="flex items-center px-4 py-2.5 text-sm hover:bg-surface-container-low text-on-surface" href="#"><span class="material-symbols-outlined mr-3 text-lg" data-icon="search">search</span>Search</a>
+<a class="flex items-center px-4 py-2.5 text-sm hover:bg-surface-container-low text-on-surface" href="#"><span class="material-symbols-outlined mr-3 text-lg" data-icon="sort">sort</span>Sort by</a>
+<a class="flex items-center px-4 py-2.5 text-sm hover:bg-surface-container-low text-on-surface" href="#"><span class="material-symbols-outlined mr-3 text-lg" data-icon="print">print</span>Print</a>
+</div>
+</div>
+</div>
+<!-- Task List Area -->
+<div class="space-y-4">
+<!-- High Priority Exhibit Card -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-[0_4px_24px_rgba(0,0,0,0.04)] border-l-4 border-primary">
+<div class="flex items-start gap-4">
+<input class="mt-1.5 w-6 h-6 rounded-lg border-2 border-outline-variant text-tertiary focus:ring-0 transition-all cursor-pointer" type="checkbox"/>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h3 class="text-lg font-bold font-headline text-on-surface leading-tight mb-1">Finalize Brand Guidelines</h3>
+<span class="px-2.5 py-1 rounded-md bg-error-container text-on-error-container text-[10px] font-black uppercase tracking-wider shrink-0">Priority</span>
+</div>
+<p class="text-sm text-on-surface-variant/80 mb-3">Review typography tokens and spacing scale for the Architect UI.</p>
+<div class="flex items-center gap-3">
+<span class="flex items-center text-[11px] font-bold text-outline uppercase tracking-widest"><span class="material-symbols-outlined text-sm mr-1" data-icon="schedule">schedule</span>10:00 AM</span>
+<span class="flex items-center text-[11px] font-bold text-primary uppercase tracking-widest"><span class="material-symbols-outlined text-sm mr-1" data-icon="sell">sell</span>Work</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Standard Task Card -->
+<div class="p-6 rounded-2xl bg-surface-container-low hover:bg-surface-container-lowest transition-all group border border-transparent hover:border-outline-variant/10">
+<div class="flex items-start gap-4">
+<input class="mt-1 w-5 h-5 rounded-md border-2 border-outline-variant text-tertiary focus:ring-0 transition-all cursor-pointer" type="checkbox"/>
+<div class="flex-1">
+<h3 class="font-bold text-on-surface mb-0.5">Renew Spotify Subscription</h3>
+<p class="text-sm text-outline">Check family plan settings.</p>
+</div>
+</div>
+</div>
+<!-- Focus Exhibit Card (Visual Depth) -->
+<div class="relative overflow-hidden p-6 rounded-2xl bg-primary-container text-on-primary-container">
+<div class="absolute -right-8 -bottom-8 opacity-10">
+<span class="material-symbols-outlined text-9xl" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div class="relative z-10 flex items-start gap-4">
+<input class="mt-1 w-5 h-5 rounded-md border-2 border-on-primary-container/30 text-tertiary focus:ring-0 transition-all cursor-pointer bg-transparent" type="checkbox"/>
+<div class="flex-1">
+<h3 class="font-bold text-white mb-0.5">Call Architects Office</h3>
+<p class="text-sm text-on-primary-container/80">Discuss the mezzanine floor lighting proposal.</p>
+</div>
+</div>
+</div>
+<!-- Standard Task Card -->
+<div class="p-6 rounded-2xl bg-surface-container-low hover:bg-surface-container-lowest transition-all group">
+<div class="flex items-start gap-4">
+<input class="mt-1 w-5 h-5 rounded-md border-2 border-outline-variant text-tertiary focus:ring-0 transition-all cursor-pointer" type="checkbox"/>
+<div class="flex-1">
+<h3 class="font-bold text-on-surface mb-0.5">Pick up dry cleaning</h3>
+<div class="flex items-center gap-2 mt-2">
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container text-[10px] font-bold uppercase tracking-tighter">Personal</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Standard Task Card (Completed state visual) -->
+<div class="p-6 rounded-2xl bg-surface-container/50 opacity-60">
+<div class="flex items-start gap-4">
+<input checked="" class="mt-1 w-5 h-5 rounded-md border-2 border-tertiary bg-tertiary text-on-tertiary focus:ring-0 transition-all cursor-pointer" type="checkbox"/>
+<div class="flex-1">
+<h3 class="font-bold text-on-surface line-through decoration-primary/30">Buy minimalist desk lamp</h3>
+<p class="text-xs text-outline mt-1">From the wishlist collection</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Floating Action Button -->
+<button class="fixed bottom-24 right-6 w-14 h-14 flex items-center justify-center rounded-2xl bg-primary text-on-primary shadow-xl hover:shadow-2xl active:scale-95 transition-all z-40">
+<span class="material-symbols-outlined text-2xl font-bold" data-icon="add">add</span>
+</button>
+<!-- BottomNavBar Shell -->
+<nav class="fixed bottom-0 w-full z-50 pb-safe bg-slate-50/85 backdrop-blur-md shadow-sm flex justify-around items-center h-20 w-full px-4">
+<!-- Tasks (Active) -->
+<a class="flex flex-col items-center justify-center bg-blue-100 text-blue-900 rounded-2xl px-5 py-1.5 scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-[10px] font-bold font-inter uppercase tracking-widest mt-0.5">Tasks</span>
+</a>
+<!-- Calendar -->
+<a class="flex flex-col items-center justify-center text-slate-500 hover:bg-slate-200/50 px-5 py-1.5 scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="calendar_today">calendar_today</span>
+<span class="text-[10px] font-bold font-inter uppercase tracking-widest mt-0.5">Calendar</span>
+</a>
+<!-- Mine -->
+<a class="flex flex-col items-center justify-center text-slate-500 hover:bg-slate-200/50 px-5 py-1.5 scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="person">person</span>
+<span class="text-[10px] font-bold font-inter uppercase tracking-widest mt-0.5">Mine</span>
+</a>
+</nav>
+</body></html>

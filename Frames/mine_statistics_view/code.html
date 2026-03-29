@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Curator - Mine</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-background": "#191c1d",
+              "tertiary-container": "#006767",
+              "primary-fixed-dim": "#b1c5ff",
+              "secondary-fixed": "#dce3ee",
+              "surface-container-highest": "#e1e3e4",
+              "secondary": "#585f69",
+              "on-secondary-fixed-variant": "#404750",
+              "surface-dim": "#d9dadb",
+              "outline-variant": "#c3c6d5",
+              "tertiary-fixed": "#93f2f2",
+              "surface-container-low": "#f3f4f5",
+              "primary-container": "#1a56be",
+              "inverse-primary": "#b1c5ff",
+              "secondary-fixed-dim": "#c0c7d2",
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#f8f9fa",
+              "on-tertiary-container": "#85e4e4",
+              "secondary-container": "#d9e0eb",
+              "outline": "#737784",
+              "on-surface-variant": "#434653",
+              "on-primary": "#ffffff",
+              "background": "#f8f9fa",
+              "tertiary-fixed-dim": "#76d6d5",
+              "on-tertiary": "#ffffff",
+              "on-tertiary-fixed-variant": "#004f4f",
+              "primary": "#003f98",
+              "inverse-on-surface": "#f0f1f2",
+              "surface-variant": "#e1e3e4",
+              "on-error": "#ffffff",
+              "primary-fixed": "#d9e2ff",
+              "surface-tint": "#1f59c1",
+              "error": "#ba1a1a",
+              "on-primary-fixed-variant": "#00419d",
+              "inverse-surface": "#2e3132",
+              "tertiary": "#004d4d",
+              "on-error-container": "#93000a",
+              "on-tertiary-fixed": "#002020",
+              "on-secondary": "#ffffff",
+              "on-primary-container": "#c5d4ff",
+              "surface": "#f8f9fa",
+              "error-container": "#ffdad6",
+              "on-primary-fixed": "#001946",
+              "on-secondary-container": "#5c636d",
+              "surface-container-high": "#e7e8e9",
+              "on-secondary-fixed": "#151c24",
+              "on-surface": "#191c1d",
+              "surface-container": "#edeeef"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-slate-50/85 dark:bg-slate-900/85 backdrop-blur-md fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<button class="text-blue-900 dark:text-blue-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all duration-300 ease-in-out p-2 rounded-full">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="text-xl font-black text-blue-900 dark:text-blue-100 font-manrope tracking-tight font-bold">The Curator</h1>
+</div>
+<button class="text-blue-900 dark:text-blue-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all duration-300 ease-in-out p-2 rounded-full">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+<!-- Profile Header Section -->
+<section class="mb-10 flex flex-col md:flex-row items-center gap-6">
+<div class="relative group">
+<div class="w-24 h-24 rounded-full overflow-hidden border-2 border-primary-fixed-dim">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="Close-up professional portrait of a man with a friendly expression in a minimalist studio setting with soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmUjxkA2HIYzNSHU2nNO2I-xFlrgeNOLaZKfgvAdKA0Zydu79gZ1FtaGJMtS6D2mhJ3d4R3xkBgY3TrMmKHmyNxDPAynP4kcrPqWtvF_GpsT9ZizFiyOJa2wOKxe2BV8PGNq16mC3-5oqh2K-coWQqXOj_ttfuYVou7IFq4wyefgV7_kJpa-Jbv_VDmayl0LONTwEZf1ofX6yShnjMNuNKiN_qnA14zixlyE6u8Ix30xswF_SdI8no3NlSRhKgziC7p6cIEo1V4Cw"/>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-tertiary text-on-tertiary p-1.5 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">stars</span>
+</div>
+</div>
+<div class="text-center md:text-left">
+<h2 class="text-3xl font-headline font-extrabold tracking-tight text-on-surface mb-1">Alex Chen</h2>
+<p class="text-secondary font-medium body-md tracking-wide uppercase text-xs">Architectural Designer</p>
+</div>
+</section>
+<!-- Stats Grid (Bento Style) -->
+<section class="mb-12">
+<div class="flex items-end justify-between mb-6">
+<h3 class="text-2xl font-headline font-bold text-on-surface">Statistics</h3>
+<span class="text-primary font-bold text-xs uppercase tracking-widest bg-primary-fixed px-3 py-1 rounded-full">This Month</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<!-- Completed Card -->
+<div class="bg-surface-container-lowest p-6 rounded-xl flex flex-col justify-between h-40 transition-all hover:bg-primary-fixed">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-tertiary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-[10px] font-bold text-secondary uppercase tracking-tighter">+12%</span>
+</div>
+<div>
+<p class="text-4xl font-headline font-black text-on-surface">45</p>
+<p class="text-xs font-bold text-secondary uppercase tracking-widest mt-1">Completed Tasks</p>
+</div>
+</div>
+<!-- Pending Card -->
+<div class="bg-surface-container-low p-6 rounded-xl flex flex-col justify-between h-40 transition-all hover:bg-surface-container-high">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-primary" data-icon="pending">pending</span>
+<span class="text-[10px] font-bold text-secondary uppercase tracking-tighter">-2%</span>
+</div>
+<div>
+<p class="text-4xl font-headline font-black text-on-surface">12</p>
+<p class="text-xs font-bold text-secondary uppercase tracking-widest mt-1">Pending Tasks</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Daily Task Completion (Bar Chart Simulation) -->
+<section class="mb-12">
+<h3 class="text-xl font-headline font-bold text-on-surface mb-6">Daily Task Completion</h3>
+<div class="bg-surface-container-lowest p-8 rounded-xl">
+<div class="flex items-end justify-between h-48 gap-2">
+<!-- Monday -->
+<div class="flex flex-col items-center flex-1 group">
+<div class="w-full bg-secondary-container rounded-t-lg transition-all group-hover:bg-primary h-[30%]"></div>
+<span class="text-[10px] font-bold text-secondary mt-3 group-hover:text-primary">M</span>
+</div>
+<!-- Tuesday -->
+<div class="flex flex-col items-center flex-1 group">
+<div class="w-full bg-secondary-container rounded-t-lg transition-all group-hover:bg-primary h-[55%]"></div>
+<span class="text-[10px] font-bold text-secondary mt-3 group-hover:text-primary">T</span>
+</div>
+<!-- Wednesday -->
+<div class="flex flex-col items-center flex-1 group">
+<div class="w-full bg-secondary-container rounded-t-lg transition-all group-hover:bg-primary h-[85%]"></div>
+<span class="text-[10px] font-bold text-secondary mt-3 group-hover:text-primary">W</span>
+</div>
+<!-- Thursday -->
+<div class="flex flex-col items-center flex-1 group">
+<div class="w-full bg-primary rounded-t-lg h-[95%]"></div>
+<span class="text-[10px] font-bold text-primary mt-3">T</span>
+</div>
+<!-- Friday -->
+<div class="flex flex-col items-center flex-1 group">
+<div class="w-full bg-secondary-container rounded-t-lg transition-all group-hover:bg-primary h-[40%]"></div>
+<span class="text-[10px] font-bold text-secondary mt-3 group-hover:text-primary">F</span>
+</div>
+<!-- Saturday -->
+<div class="flex flex-col items-center flex-1 group">
+<div class="w-full bg-secondary-container rounded-t-lg transition-all group-hover:bg-primary h-[20%]"></div>
+<span class="text-[10px] font-bold text-secondary mt-3 group-hover:text-primary">S</span>
+</div>
+<!-- Sunday -->
+<div class="flex flex-col items-center flex-1 group">
+<div class="w-full bg-secondary-container rounded-t-lg transition-all group-hover:bg-primary h-[15%]"></div>
+<span class="text-[10px] font-bold text-secondary mt-3 group-hover:text-primary">S</span>
+</div>
+</div>
+<div class="mt-8 flex justify-center gap-6">
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-primary"></div>
+<span class="text-[10px] font-bold text-on-surface uppercase tracking-wider">Completed</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-secondary-container"></div>
+<span class="text-[10px] font-bold text-secondary uppercase tracking-wider">Average</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Category Pie Chart Simulation -->
+<section class="mb-20">
+<h3 class="text-xl font-headline font-bold text-on-surface mb-6">Pending Tasks by Category</h3>
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col md:flex-row items-center gap-10">
+<div class="relative w-40 h-40">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 36 36">
+<!-- Work (50%) -->
+<circle class="stroke-primary" cx="18" cy="18" fill="transparent" r="16" stroke-dasharray="50 100" stroke-width="4"></circle>
+<!-- Personal (30%) -->
+<circle class="stroke-tertiary" cx="18" cy="18" fill="transparent" r="16" stroke-dasharray="30 100" stroke-dashoffset="-50" stroke-width="4"></circle>
+<!-- Health (20%) -->
+<circle class="stroke-secondary-container" cx="18" cy="18" fill="transparent" r="16" stroke-dasharray="20 100" stroke-dashoffset="-80" stroke-width="4"></circle>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center flex-col">
+<span class="text-lg font-black text-on-surface">12</span>
+<span class="text-[8px] font-bold text-secondary uppercase tracking-tighter">Total</span>
+</div>
+</div>
+<div class="flex flex-col gap-4 flex-1 w-full">
+<div class="flex items-center justify-between p-3 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<span class="text-xs font-bold text-on-surface">Work</span>
+</div>
+<span class="text-xs font-black text-on-surface">6</span>
+</div>
+<div class="flex items-center justify-between p-3 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-tertiary"></div>
+<span class="text-xs font-bold text-on-surface">Personal</span>
+</div>
+<span class="text-xs font-black text-on-surface">4</span>
+</div>
+<div class="flex items-center justify-between p-3 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-secondary-container"></div>
+<span class="text-xs font-bold text-on-surface">Health</span>
+</div>
+<span class="text-xs font-black text-on-surface">2</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- FAB -->
+<button class="fixed bottom-24 right-6 w-14 h-14 bg-primary text-on-primary rounded-2xl shadow-lg flex items-center justify-center transition-all duration-300 hover:scale-105 active:scale-95 z-40">
+<span class="material-symbols-outlined text-3xl" data-icon="add">add</span>
+</button>
+<!-- BottomNavBar -->
+<nav class="bg-slate-50/85 dark:bg-slate-900/85 backdrop-blur-md fixed bottom-0 w-full z-50 pb-safe shadow-sm dark:shadow-none flex justify-around items-center h-20 px-4">
+<!-- Tasks -->
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-1.5 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="check_circle">check_circle</span>
+<span class="text-[10px] font-bold font-inter uppercase tracking-widest">Tasks</span>
+</a>
+<!-- Calendar -->
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-1.5 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="calendar_today">calendar_today</span>
+<span class="text-[10px] font-bold font-inter uppercase tracking-widest">Calendar</span>
+</a>
+<!-- Mine (ACTIVE) -->
+<a class="flex flex-col items-center justify-center bg-blue-100 dark:bg-blue-900/40 text-blue-900 dark:text-blue-100 rounded-2xl px-5 py-1.5 scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="text-[10px] font-bold font-inter uppercase tracking-widest">Mine</span>
+</a>
+</nav>
+</body></html>
