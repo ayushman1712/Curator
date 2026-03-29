@@ -1,0 +1,24 @@
+# Local Android/Gradle toolchains and caches
+.android-sdk/
+.android-avd/
+.gradle/
+.gradle-user-home/
+.kotlin/
+build-tools-temp/
+
+# Git metadata directory used by separate git dir setup
+.gitdata/
+repo-meta/
+.git
+
+# Android build outputs
+**/build/
+app/build/
+
+# Local machine config
+local.properties
+
+# IDE files
+.idea/
+*.iml
+.vscode/
